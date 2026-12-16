@@ -8,11 +8,13 @@ Estou fazendo a transição para **tecnologia e automação**: curso Técnico em
 - Programação: Python, programação orientada a objetos, HTML, CSS e JavaScript
 - Automação: CLP e lógica ladder, Modbus TCP, supervisório, automação com IA (N8N), IoT e casa inteligente
 - 3D na web: Three.js (mapa interativo de casa inteligente)
+- Dados: tratamento de bases públicas grandes com pandas (CSV de 1 GB da Anatel) e mapas na web com Leaflet
 - Segurança: fundamentos de segurança cibernética (Cisco)
 
 ### 🚀 Projetos
 | Projeto | O que faz | Tecnologias |
 |---|---|---|
+| [radar-de-sinal](https://github.com/ZayaConor/radar-de-sinal) · [▶ ver online](https://zayaconor.github.io/radar-de-sinal/) | Digite um CEP e veja as antenas de celular da Anatel ao redor, com nota do sinal por operadora (Vivo, Claro, TIM), 4G/5G e dados que se atualizam sozinhos toda semana | Python, pandas, JavaScript, Leaflet, dados abertos, GitHub Actions |
 | [casa-digital-idoso](https://github.com/ZayaConor/casa-digital-idoso) · [▶ ver online](https://zayaconor.github.io/casa-digital-idoso/) | Mapa 3D de monitoramento de idoso sem câmera: mostra o cômodo onde a pessoa está, simula queda, Alexa pergunta se está tudo bem e avisa a família | JavaScript, Three.js, IoT |
 | [detector-presenca-wifi-esp32](https://github.com/ZayaConor/detector-presenca-wifi-esp32) | Radar Wi-Fi: detecta movimento pelo CSI do Wi-Fi, sem câmera, com página de radar e respiração (experimental, diagnóstico documentado) | ESP32, C++, Wi-Fi CSI, Python |
 | [diagnostico-pon-gpon](https://github.com/ZayaConor/diagnostico-pon-gpon) | Lê a lista de ONTs da OLT e aponta se a falha está no tronco, na CTO ou no drop, com ordens de serviço por prioridade | Python, GPON, testes |
