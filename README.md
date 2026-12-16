@@ -14,16 +14,16 @@ Estou fazendo a transição para **tecnologia e automação**: curso Técnico em
 ### 🚀 Projetos
 | Projeto | O que faz | Tecnologias |
 |---|---|---|
-| [radar-de-sinal](https://github.com/ZayaConor/radar-de-sinal) · [▶ ver online](https://zayaconor.github.io/radar-de-sinal/) | Digite um CEP e veja as antenas de celular da Anatel ao redor, com nota do sinal por operadora (Vivo, Claro, TIM), 4G/5G e dados que se atualizam sozinhos toda semana | Python, pandas, JavaScript, Leaflet, dados abertos, GitHub Actions |
-| [casa-digital-idoso](https://github.com/ZayaConor/casa-digital-idoso) · [▶ ver online](https://zayaconor.github.io/casa-digital-idoso/) | Mapa 3D de monitoramento de idoso sem câmera: mostra o cômodo onde a pessoa está, simula queda, Alexa pergunta se está tudo bem e avisa a família | JavaScript, Three.js, IoT |
-| [detector-presenca-wifi-esp32](https://github.com/ZayaConor/detector-presenca-wifi-esp32) | Radar Wi-Fi: detecta movimento pelo CSI do Wi-Fi, sem câmera, com página de radar e respiração (experimental, diagnóstico documentado) | ESP32, C++, Wi-Fi CSI, Python |
-| [diagnostico-pon-gpon](https://github.com/ZayaConor/diagnostico-pon-gpon) | Lê a lista de ONTs da OLT e aponta se a falha está no tronco, na CTO ou no drop, com ordens de serviço por prioridade | Python, GPON, testes |
-| [supervisorio-modbus-tanque](https://github.com/ZayaConor/supervisorio-modbus-tanque) | Supervisório com Modbus TCP feito do zero: CLP simulado controla o nível de um tanque, com alarmes e histórico | Python, Modbus TCP, sockets |
-| [simulador-clp-esteira](https://github.com/ZayaConor/simulador-clp-esteira) | CLP simulado com lógica ladder (selo, TON, CTU) controlando uma esteira de embalagem, com emergência e alarme | Python, CLP, ladder |
-| [calculadora-enlace-gpon](https://github.com/ZayaConor/calculadora-enlace-gpon) | Calcula o orçamento de potência de um enlace FTTH/GPON e diz se o sinal chega na ONT | Python, testes |
-| [monitor-de-rede](https://github.com/ZayaConor/monitor-de-rede) | Faz ping em hosts, mede a latência, salva o histórico em CSV e alerta quedas | Python, redes, CSV |
-| [ordens-de-servico](https://github.com/ZayaConor/ordens-de-servico) | Controle de ordens de serviço de instalação e reparo | Python, POO, SQLite |
-| [casa-inteligente-esp32](https://github.com/ZayaConor/casa-inteligente-esp32) | Sensor de temperatura, relé e página web pelo Wi-Fi, com modo automático | ESP32, C++, IoT |
+| [radar-de-sinal](https://github.com/gabriellpolicarpo/radar-de-sinal) · [▶ ver online](https://gabriellpolicarpo.github.io/radar-de-sinal/) | Digite um CEP e veja as antenas de celular da Anatel ao redor, com nota do sinal por operadora (Vivo, Claro, TIM), 4G/5G e dados que se atualizam sozinhos toda semana | Python, pandas, JavaScript, Leaflet, dados abertos, GitHub Actions |
+| [casa-digital-idoso](https://github.com/gabriellpolicarpo/casa-digital-idoso) · [▶ ver online](https://gabriellpolicarpo.github.io/casa-digital-idoso/) | Mapa 3D de monitoramento de idoso sem câmera: mostra o cômodo onde a pessoa está, simula queda, Alexa pergunta se está tudo bem e avisa a família | JavaScript, Three.js, IoT |
+| [detector-presenca-wifi-esp32](https://github.com/gabriellpolicarpo/detector-presenca-wifi-esp32) | Radar Wi-Fi: detecta movimento pelo CSI do Wi-Fi, sem câmera, com página de radar e respiração (experimental, diagnóstico documentado) | ESP32, C++, Wi-Fi CSI, Python |
+| [diagnostico-pon-gpon](https://github.com/gabriellpolicarpo/diagnostico-pon-gpon) | Lê a lista de ONTs da OLT e aponta se a falha está no tronco, na CTO ou no drop, com ordens de serviço por prioridade | Python, GPON, testes |
+| [supervisorio-modbus-tanque](https://github.com/gabriellpolicarpo/supervisorio-modbus-tanque) | Supervisório com Modbus TCP feito do zero: CLP simulado controla o nível de um tanque, com alarmes e histórico | Python, Modbus TCP, sockets |
+| [simulador-clp-esteira](https://github.com/gabriellpolicarpo/simulador-clp-esteira) | CLP simulado com lógica ladder (selo, TON, CTU) controlando uma esteira de embalagem, com emergência e alarme | Python, CLP, ladder |
+| [calculadora-enlace-gpon](https://github.com/gabriellpolicarpo/calculadora-enlace-gpon) | Calcula o orçamento de potência de um enlace FTTH/GPON e diz se o sinal chega na ONT | Python, testes |
+| [monitor-de-rede](https://github.com/gabriellpolicarpo/monitor-de-rede) | Faz ping em hosts, mede a latência, salva o histórico em CSV e alerta quedas | Python, redes, CSV |
+| [ordens-de-servico](https://github.com/gabriellpolicarpo/ordens-de-servico) | Controle de ordens de serviço de instalação e reparo | Python, POO, SQLite |
+| [casa-inteligente-esp32](https://github.com/gabriellpolicarpo/casa-inteligente-esp32) | Sensor de temperatura, relé e página web pelo Wi-Fi, com modo automático | ESP32, C++, IoT |
 
 ### 📜 Certificados
 | Área | Certificados |
